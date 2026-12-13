@@ -1,0 +1,527 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:44:55,692 [    INFO] Validating 494 files
+2026-12-13 06:45:07,852 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:45:07,880 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:45:07,892 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:45:08,634 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:45:08,732 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:45:08,774 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:45:08,877 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:45:08,893 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:45:10,089 [    INFO] [1/494] sub-B1661/sub-B1661_ses-20210604T132731_image.nwb: 2 issues
+2026-12-13 06:45:10,229 [    INFO] [2/494] sub-B1661/sub-B1661_ses-20210531T092540_image.nwb: 2 issues
+2026-12-13 06:45:10,390 [    INFO] [3/494] sub-B1661/sub-B1661_ses-20210602T131603_image.nwb: 2 issues
+2026-12-13 06:45:11,199 [    INFO] [4/494] sub-B1661/sub-B1661_ses-20210610T160656_image.nwb: 2 issues
+2026-12-13 06:45:11,340 [    INFO] [5/494] sub-B1661/sub-B1661_ses-20210607T122703_image.nwb: 2 issues
+2026-12-13 06:45:11,474 [    INFO] [6/494] sub-B1664/sub-B1664_ses-20210609T130710_image.nwb: 2 issues
+2026-12-13 06:45:11,623 [    INFO] [7/494] sub-B1664/sub-B1664_ses-20210611T172316_image.nwb: 2 issues
+2026-12-13 06:45:11,678 [    INFO] [8/494] sub-B1661/sub-B1661_ses-20210531T155412_image.nwb: 3 issues
+2026-12-13 06:45:17,144 [    INFO] [9/494] sub-B1664/sub-B1664_ses-20210602T141438_image.nwb: 2 issues
+2026-12-13 06:45:17,792 [    INFO] [10/494] sub-V5168/sub-V5168_ses-20200120T125915_image.nwb: 2 issues
+2026-12-13 06:45:17,795 [    INFO] [11/494] sub-B1664/sub-B1664_ses-20210605T140531_image.nwb: 3 issues
+2026-12-13 06:45:18,691 [    INFO] [12/494] sub-B1664/sub-B1664_ses-20210607T141712_image.nwb: 2 issues
+2026-12-13 06:45:19,630 [    INFO] [13/494] sub-B1664/sub-B1664_ses-20210531T101423_image.nwb: 2 issues
+2026-12-13 06:45:19,658 [    INFO] [14/494] sub-V5168/sub-V5168_ses-20200108T102118_image.nwb: 2 issues
+2026-12-13 06:45:19,684 [    INFO] [15/494] sub-V5168/sub-V5168_ses-20200110T115127_image.nwb: 2 issues
+2026-12-13 06:45:20,122 [    INFO] [16/494] sub-V5168/sub-V5168_ses-20200113T152017_image.nwb: 3 issues
+2026-12-13 06:45:24,039 [    INFO] [17/494] sub-V5168/sub-V5168_ses-20200117T145319_image.nwb: 2 issues
+2026-12-13 06:45:25,151 [    INFO] [18/494] sub-V6077/sub-V6077_ses-20200616T104125_image.nwb: 2 issues
+2026-12-13 06:45:25,381 [    INFO] [19/494] sub-V5168/sub-V5168_ses-20200115T154635_image.nwb: 2 issues
+2026-12-13 06:45:25,684 [    INFO] [20/494] sub-V6077/sub-V6077_ses-20200626T120402_image.nwb: 2 issues
+2026-12-13 06:45:26,729 [    INFO] [21/494] sub-V6077/sub-V6077_ses-20200618T101315_image.nwb: 2 issues
+2026-12-13 06:45:27,228 [    INFO] [22/494] sub-V6077/sub-V6077_ses-20200629T122157_image.nwb: 2 issues
+2026-12-13 06:45:28,106 [    INFO] [23/494] sub-V6077/sub-V6077_ses-20200624T122811_image.nwb: 2 issues
+2026-12-13 06:45:28,238 [    INFO] [24/494] sub-V6077/sub-V6077_ses-20200621T130144_image.nwb: 3 issues
+2026-12-13 06:45:30,505 [    INFO] [25/494] sub-V3580/sub-V3580_ses-20190724T095033_image.nwb: 2 issues
+2026-12-13 06:45:32,044 [    INFO] [26/494] sub-V1259/sub-V1259_ses-20181207T194651_image.nwb: 3 issues
+2026-12-13 06:45:32,149 [    INFO] [27/494] sub-V1259/sub-V1259_ses-20181205T134535_image.nwb: 2 issues
+2026-12-13 06:45:32,483 [    INFO] [28/494] sub-V3580/sub-V3580_ses-20190724T163611_image.nwb: 3 issues
+2026-12-13 06:45:33,199 [    INFO] [29/494] sub-V4058/sub-V4058_ses-20191003T141338_image.nwb: 2 issues
+2026-12-13 06:45:35,380 [    INFO] [30/494] sub-V4058/sub-V4058_ses-20191005T173228_image.nwb: 2 issues
+2026-12-13 06:45:36,251 [    INFO] [31/494] sub-V4058/sub-V4058_ses-20191007T120405_image.nwb: 2 issues
+2026-12-13 06:45:36,407 [    INFO] [32/494] sub-V4058/sub-V4058_ses-20191001T074904_image.nwb: 2 issues
+2026-12-13 06:45:39,595 [    INFO] [33/494] sub-V4058/sub-V4058_ses-20191009T145534_image.nwb: 2 issues
+2026-12-13 06:45:40,509 [    INFO] [34/494] sub-V3812/sub-V3812_ses-20190823T125523_image.nwb: 2 issues
+2026-12-13 06:45:40,559 [    INFO] [35/494] sub-V4058/sub-V4058_ses-20191001T140326_obj-2i9jaq_image.nwb: 3 issues
+2026-12-13 06:45:40,621 [    INFO] [36/494] sub-V3812/sub-V3812_ses-20190817T142507_image.nwb: 2 issues
+2026-12-13 06:45:41,134 [    INFO] [37/494] sub-V4058/sub-V4058_ses-20191001T140326_obj-1bl8gsh_image.nwb: 3 issues
+2026-12-13 06:45:42,432 [    INFO] [38/494] sub-V3812/sub-V3812_ses-20190819T150010_image.nwb: 2 issues
+2026-12-13 06:45:43,292 [    INFO] [39/494] sub-V3812/sub-V3812_ses-20190821T140440_image.nwb: 2 issues
+2026-12-13 06:45:43,631 [    INFO] [40/494] sub-V3812/sub-V3812_ses-20190815T171202_image.nwb: 3 issues
+2026-12-13 06:45:46,416 [    INFO] [41/494] sub-V3812/sub-V3812_ses-20190815T102154_image.nwb: 2 issues
+2026-12-13 06:45:47,875 [    INFO] [42/494] sub-V3975/sub-V3975_ses-20190921T142724_image.nwb: 2 issues
+2026-12-13 06:45:48,277 [    INFO] [43/494] sub-V3975/sub-V3975_ses-20190930T125228_image.nwb: 2 issues
+2026-12-13 06:45:48,598 [    INFO] [44/494] sub-V3975/sub-V3975_ses-20190924T124843_image.nwb: 3 issues
+2026-12-13 06:45:48,714 [    INFO] [45/494] sub-V3975/sub-V3975_ses-20190927T131134_image.nwb: 2 issues
+2026-12-13 06:45:49,041 [    INFO] [46/494] sub-V3975/sub-V3975_ses-20190919T103223_image.nwb: 2 issues
+2026-12-13 06:45:49,686 [    INFO] [47/494] sub-V8546/sub-V8546_ses-20201127T182256_image.nwb: 2 issues
+2026-12-13 06:45:49,830 [    INFO] [48/494] sub-V3975/sub-V3975_ses-20191002T164517_image.nwb: 2 issues
+2026-12-13 06:45:53,637 [    INFO] [49/494] sub-V8546/sub-V8546_ses-20201124T153853_image.nwb: 2 issues
+2026-12-13 06:45:55,100 [    INFO] [50/494] sub-V8546/sub-V8546_ses-20201122T133953_image.nwb: 2 issues
+2026-12-13 06:45:55,906 [    INFO] [51/494] sub-V4494/sub-V4494_ses-20191113T090737_image.nwb: 2 issues
+2026-12-13 06:45:56,042 [    INFO] [52/494] sub-V8546/sub-V8546_ses-20201118T160119_image.nwb: 3 issues
+2026-12-13 06:45:56,594 [    INFO] [53/494] sub-V8546/sub-V8546_ses-20201120T135404_image.nwb: 2 issues
+2026-12-13 06:45:56,637 [    INFO] [54/494] sub-V8546/sub-V8546_ses-20201118T092911_image.nwb: 2 issues
+2026-12-13 06:45:57,926 [    INFO] [55/494] sub-V4494/sub-V4494_ses-20191118T165924_image.nwb: 2 issues
+2026-12-13 06:45:58,017 [    INFO] [56/494] sub-V4494/sub-V4494_ses-20191113T153158_image.nwb: 3 issues
+2026-12-13 06:46:00,430 [    INFO] [57/494] sub-V4494/sub-V4494_ses-20191115T113427_image.nwb: 2 issues
+2026-12-13 06:46:02,197 [    INFO] [58/494] sub-V4494/sub-V4494_ses-20191120T125739_image.nwb: 2 issues
+2026-12-13 06:46:02,450 [    INFO] [59/494] sub-V4494/sub-V4494_ses-20191122T161109_image.nwb: 2 issues
+2026-12-13 06:46:03,957 [    INFO] [60/494] sub-V4528/sub-V4528_ses-20191120T121819_image.nwb: 2 issues
+2026-12-13 06:46:04,070 [    INFO] [61/494] sub-V4528/sub-V4528_ses-20191111T162731_image.nwb: 3 issues
+2026-12-13 06:46:04,945 [    INFO] [62/494] sub-V4528/sub-V4528_ses-20191118T151843_image.nwb: 2 issues
+2026-12-13 06:46:05,179 [    INFO] [63/494] sub-V4528/sub-V4528_ses-20191115T123015_image.nwb: 2 issues
+2026-12-13 06:46:05,320 [    INFO] [64/494] sub-V4528/sub-V4528_ses-20191111T095223_image.nwb: 2 issues
+2026-12-13 06:46:07,554 [    INFO] [65/494] sub-V4528/sub-V4528_ses-20191113T121905_image.nwb: 2 issues
+2026-12-13 06:46:08,604 [    INFO] [66/494] sub-V4480/sub-V4480_ses-20191114T131118_image.nwb: 2 issues
+2026-12-13 06:46:09,493 [    INFO] [67/494] sub-V4480/sub-V4480_ses-20191106T161639_image.nwb: 3 issues
+2026-12-13 06:46:10,195 [    INFO] [68/494] sub-V4480/sub-V4480_ses-20191108T102213_image.nwb: 2 issues
+2026-12-13 06:46:11,480 [    INFO] [69/494] sub-V4480/sub-V4480_ses-20191110T155734_image.nwb: 2 issues
+2026-12-13 06:46:12,527 [    INFO] [70/494] sub-V6403/sub-V6403_ses-20200819T135754_image.nwb: 2 issues
+2026-12-13 06:46:12,754 [    INFO] [71/494] sub-V4480/sub-V4480_ses-20191106T095058_image.nwb: 2 issues
+2026-12-13 06:46:12,840 [    INFO] [72/494] sub-V4480/sub-V4480_ses-20191112T143423_image.nwb: 2 issues
+2026-12-13 06:46:14,564 [    INFO] [73/494] sub-V6403/sub-V6403_ses-20200823T173706_image.nwb: 2 issues
+2026-12-13 06:46:16,215 [    INFO] [74/494] sub-V6403/sub-V6403_ses-20200817T163107_image.nwb: 3 issues
+2026-12-13 06:46:16,880 [    INFO] [75/494] sub-V6403/sub-V6403_ses-20200817T101807_image.nwb: 2 issues
+2026-12-13 06:46:17,446 [    INFO] [76/494] sub-V6403/sub-V6403_ses-20200825T160639_image.nwb: 2 issues
+2026-12-13 06:46:18,505 [    INFO] [77/494] sub-V6403/sub-V6403_ses-20200821T144217_image.nwb: 2 issues
+2026-12-13 06:46:19,318 [    INFO] [78/494] sub-B1627/sub-B1627_ses-20210603T153315_image.nwb: 2 issues
+2026-12-13 06:46:20,607 [    INFO] [79/494] sub-B1627/sub-B1627_ses-20210608T170620_image.nwb: 2 issues
+2026-12-13 06:46:20,986 [    INFO] [80/494] sub-B1627/sub-B1627_ses-20210606T163057_image.nwb: 3 issues
+2026-12-13 06:46:21,448 [    INFO] [81/494] sub-B1627/sub-B1627_ses-20210610T140524_image.nwb: 2 issues
+2026-12-13 06:46:22,239 [    INFO] [82/494] sub-B1627/sub-B1627_ses-20210613T152207_image.nwb: 2 issues
+2026-12-13 06:46:23,391 [    INFO] [83/494] sub-B1627/sub-B1627_ses-20210601T104925_image.nwb: 2 issues
+2026-12-13 06:46:25,358 [    INFO] [84/494] sub-V5678/sub-V5678_ses-20200401T170437_image.nwb: 2 issues
+2026-12-13 06:46:25,511 [    INFO] [85/494] sub-V5678/sub-V5678_ses-20200330T174203_image.nwb: 2 issues
+2026-12-13 06:46:25,668 [    INFO] [86/494] sub-V5678/sub-V5678_ses-20200326T101027_image.nwb: 2 issues
+2026-12-13 06:46:28,021 [    INFO] [87/494] sub-V5678/sub-V5678_ses-20200326T163258_image.nwb: 3 issues
+2026-12-13 06:46:28,148 [    INFO] [88/494] sub-V5678/sub-V5678_ses-20200328T133251_image.nwb: 2 issues
+2026-12-13 06:46:29,812 [    INFO] [89/494] sub-V5678/sub-V5678_ses-20200403T151633_image.nwb: 2 issues
+2026-12-13 06:46:29,902 [    INFO] [90/494] sub-V6078/sub-V6078_ses-20200625T143652_image.nwb: 2 issues
+2026-12-13 06:46:30,465 [    INFO] [91/494] sub-V6078/sub-V6078_ses-20200629T143417_image.nwb: 2 issues
+2026-12-13 06:46:32,758 [    INFO] [92/494] sub-V6078/sub-V6078_ses-20200618T091318_image.nwb: 2 issues
+2026-12-13 06:46:33,285 [    INFO] [93/494] sub-V6078/sub-V6078_ses-20200620T132125_image.nwb: 2 issues
+2026-12-13 06:46:34,157 [    INFO] [94/494] sub-V6078/sub-V6078_ses-20200623T124450_image.nwb: 3 issues
+2026-12-13 06:46:34,931 [    INFO] [95/494] sub-V6078/sub-V6078_ses-20200627T122959_image.nwb: 2 issues
+2026-12-13 06:46:35,251 [    INFO] [96/494] sub-V3974/sub-V3974_ses-20190928T183446_image.nwb: 3 issues
+2026-12-13 06:46:36,487 [    INFO] [97/494] sub-V3974/sub-V3974_ses-20190923T123114_image.nwb: 2 issues
+2026-12-13 06:46:37,524 [    INFO] [98/494] sub-V3974/sub-V3974_ses-20190925T114308_image.nwb: 2 issues
+2026-12-13 06:46:38,263 [    INFO] [99/494] sub-V3974/sub-V3974_ses-20191002T142406_image.nwb: 2 issues
+2026-12-13 06:46:39,707 [    INFO] [100/494] sub-V3974/sub-V3974_ses-20191004T155338_image.nwb: 2 issues
+2026-12-13 06:46:40,623 [    INFO] [101/494] sub-V3974/sub-V3974_ses-20190930T162428_image.nwb: 2 issues
+2026-12-13 06:46:42,341 [    INFO] [102/494] sub-V2210/sub-V2210_ses-20190220T134201_image.nwb: 2 issues
+2026-12-13 06:46:42,365 [    INFO] [103/494] sub-V2210/sub-V2210_ses-20190227T154748_image.nwb: 2 issues
+2026-12-13 06:46:42,435 [    INFO] [104/494] sub-V2210/sub-V2210_ses-20190218T142550_image.nwb: 2 issues
+2026-12-13 06:46:43,800 [    INFO] [105/494] sub-V2210/sub-V2210_ses-20190223T163756_image.nwb: 3 issues
+2026-12-13 06:46:44,634 [    INFO] [106/494] sub-V5456/sub-V5456_ses-20200228T121857_image.nwb: 2 issues
+2026-12-13 06:46:45,623 [    INFO] [107/494] sub-V5456/sub-V5456_ses-20200226T125935_image.nwb: 2 issues
+2026-12-13 06:46:45,970 [    INFO] [108/494] sub-V5456/sub-V5456_ses-20200303T132927_image.nwb: 2 issues
+2026-12-13 06:46:47,310 [    INFO] [109/494] sub-V5456/sub-V5456_ses-20200221T115505_image.nwb: 2 issues
+2026-12-13 06:46:49,944 [    INFO] [110/494] sub-V5456/sub-V5456_ses-20200219T100520_image.nwb: 2 issues
+2026-12-13 06:46:49,962 [    INFO] [111/494] sub-V6080/sub-V6080_ses-20200625T125339_image.nwb: 2 issues
+2026-12-13 06:46:50,105 [    INFO] [112/494] sub-V5456/sub-V5456_ses-20200224T121344_image.nwb: 3 issues
+2026-12-13 06:46:50,875 [    INFO] [113/494] sub-V6080/sub-V6080_ses-20200627T141523_image.nwb: 2 issues
+2026-12-13 06:46:51,294 [    INFO] [114/494] sub-V6080/sub-V6080_ses-20200623T161241_image.nwb: 2 issues
+2026-12-13 06:46:53,103 [    INFO] [115/494] sub-V6080/sub-V6080_ses-20200616T114421_image.nwb: 2 issues
+2026-12-13 06:46:53,630 [    INFO] [116/494] sub-V6080/sub-V6080_ses-20200618T111741_image.nwb: 2 issues
+2026-12-13 06:46:55,413 [    INFO] [117/494] sub-V6080/sub-V6080_ses-20200621T163304_image.nwb: 3 issues
+2026-12-13 06:46:56,239 [    INFO] [118/494] sub-V4112/sub-V4112_ses-20190930T121043_image.nwb: 2 issues
+2026-12-13 06:46:58,287 [    INFO] [119/494] sub-V4112/sub-V4112_ses-20190920T123342_image.nwb: 2 issues
+2026-12-13 06:46:58,596 [    INFO] [120/494] sub-V4112/sub-V4112_ses-20190925T154653_image.nwb: 2 issues
+2026-12-13 06:46:58,603 [    INFO] [121/494] sub-V4112/sub-V4112_ses-20190923T174343_image.nwb: 3 issues
+2026-12-13 06:46:58,743 [    INFO] [122/494] sub-V3582/sub-V3582_ses-20190728T130601_image.nwb: 2 issues
+2026-12-13 06:46:59,790 [    INFO] [123/494] sub-V3582/sub-V3582_ses-20190730T131331_image.nwb: 2 issues
+2026-12-13 06:47:00,347 [    INFO] [124/494] sub-V3582/sub-V3582_ses-20190805T131923_image.nwb: 2 issues
+2026-12-13 06:47:04,125 [    INFO] [125/494] sub-V3582/sub-V3582_ses-20190726T175100_image.nwb: 3 issues
+2026-12-13 06:47:04,889 [    INFO] [126/494] sub-V3582/sub-V3582_ses-20190801T120531_image.nwb: 2 issues
+2026-12-13 06:47:06,011 [    INFO] [127/494] sub-V1618/sub-V1618_ses-20190116T141731_image.nwb: 3 issues
+2026-12-13 06:47:06,338 [    INFO] [128/494] sub-V5488/sub-V5488_ses-20200225T122357_image.nwb: 2 issues
+2026-12-13 06:47:07,026 [    INFO] [129/494] sub-V5488/sub-V5488_ses-20200219T143411_image.nwb: 2 issues
+2026-12-13 06:47:07,247 [    INFO] [130/494] sub-V1618/sub-V1618_ses-20190110T151636_image.nwb: 2 issues
+2026-12-13 06:47:07,487 [    INFO] [131/494] sub-V5488/sub-V5488_ses-20200221T134616_image.nwb: 2 issues
+2026-12-13 06:47:07,659 [    INFO] [132/494] sub-V5488/sub-V5488_ses-20200212T122853_image.nwb: 2 issues
+2026-12-13 06:47:10,727 [    INFO] [133/494] sub-V6074/sub-V6074_ses-20200619T111812_image.nwb: 2 issues
+2026-12-13 06:47:11,411 [    INFO] [134/494] sub-V6074/sub-V6074_ses-20200629T130446_image.nwb: 2 issues
+2026-12-13 06:47:13,051 [    INFO] [135/494] sub-V6074/sub-V6074_ses-20200626T134410_image.nwb: 2 issues
+2026-12-13 06:47:13,501 [    INFO] [136/494] sub-V6074/sub-V6074_ses-20200624T141236_image.nwb: 2 issues
+2026-12-13 06:47:14,602 [    INFO] [137/494] sub-V4485/sub-V4485_ses-20191114T124354_image.nwb: 2 issues
+2026-12-13 06:47:14,989 [    INFO] [138/494] sub-V6074/sub-V6074_ses-20200622T123816_image.nwb: 3 issues
+2026-12-13 06:47:15,117 [    INFO] [139/494] sub-V6074/sub-V6074_ses-20200617T103012_image.nwb: 2 issues
+2026-12-13 06:47:15,448 [    INFO] [140/494] sub-V4485/sub-V4485_ses-20191105T160457_obj-hgdkgk_image.nwb: 3 issues
+2026-12-13 06:47:17,701 [    INFO] [141/494] sub-V4485/sub-V4485_ses-20191110T141127_image.nwb: 2 issues
+2026-12-13 06:47:18,961 [    INFO] [142/494] sub-V4485/sub-V4485_ses-20191105T160457_obj-11nluil_image.nwb: 3 issues
+2026-12-13 06:47:19,975 [    INFO] [143/494] sub-V5673/sub-V5673_ses-20200403T142035_image.nwb: 2 issues
+2026-12-13 06:47:20,362 [    INFO] [144/494] sub-V4485/sub-V4485_ses-20191112T125739_image.nwb: 2 issues
+2026-12-13 06:47:22,125 [    INFO] [145/494] sub-V5673/sub-V5673_ses-20200330T160119_image.nwb: 2 issues
+2026-12-13 06:47:22,487 [    INFO] [146/494] sub-V5673/sub-V5673_ses-20200327T131448_image.nwb: 2 issues
+2026-12-13 06:47:23,318 [    INFO] [147/494] sub-V5673/sub-V5673_ses-20200325T102446_image.nwb: 2 issues
+2026-12-13 06:47:23,807 [    INFO] [148/494] sub-V5673/sub-V5673_ses-20200325T163846_image.nwb: 3 issues
+2026-12-13 06:47:24,147 [    INFO] [149/494] sub-V5673/sub-V5673_ses-20200401T152251_image.nwb: 2 issues
+2026-12-13 06:47:25,405 [    INFO] [150/494] sub-B1625/sub-B1625_ses-20210608T131120_image.nwb: 2 issues
+2026-12-13 06:47:27,261 [    INFO] [151/494] sub-B1625/sub-B1625_ses-20210605T121853_image.nwb: 2 issues
+2026-12-13 06:47:28,237 [    INFO] [152/494] sub-B1625/sub-B1625_ses-20210601T152359_image.nwb: 3 issues
+2026-12-13 06:47:28,913 [    INFO] [153/494] sub-B1625/sub-B1625_ses-20210601T090212_image.nwb: 2 issues
+2026-12-13 06:47:29,022 [    INFO] [154/494] sub-B1625/sub-B1625_ses-20210603T134850_image.nwb: 2 issues
+2026-12-13 06:47:29,589 [    INFO] [155/494] sub-B1625/sub-B1625_ses-20210610T165444_image.nwb: 2 issues
+2026-12-13 06:47:30,556 [    INFO] [156/494] sub-V2211/sub-V2211_ses-20190227T141245_image.nwb: 2 issues
+2026-12-13 06:47:31,549 [    INFO] [157/494] sub-V2211/sub-V2211_ses-20190223T131227_image.nwb: 3 issues
+2026-12-13 06:47:33,017 [    INFO] [158/494] sub-V2211/sub-V2211_ses-20190218T133223_image.nwb: 2 issues
+2026-12-13 06:47:34,014 [    INFO] [159/494] sub-V2211/sub-V2211_ses-20190220T125004_image.nwb: 2 issues
+2026-12-13 06:47:35,938 [    INFO] [160/494] sub-V5473/sub-V5473_ses-20200217T155830_image.nwb: 3 issues
+2026-12-13 06:47:36,462 [    INFO] [161/494] sub-V5473/sub-V5473_ses-20200219T151606_image.nwb: 2 issues
+2026-12-13 06:47:36,971 [    INFO] [162/494] sub-V5473/sub-V5473_ses-20200212T132256_image.nwb: 2 issues
+2026-12-13 06:47:37,362 [    INFO] [163/494] sub-V5473/sub-V5473_ses-20200221T145343_image.nwb: 2 issues
+2026-12-13 06:47:38,012 [    INFO] [164/494] sub-V5473/sub-V5473_ses-20200214T114949_image.nwb: 2 issues
+2026-12-13 06:47:38,039 [    INFO] [165/494] sub-V5473/sub-V5473_ses-20200225T130207_image.nwb: 2 issues
+2026-12-13 06:47:39,153 [    INFO] [166/494] sub-V4011/sub-V4011_ses-20190927T121022_obj-1vm2pdy_image.nwb: 2 issues
+2026-12-13 06:47:41,056 [    INFO] [167/494] sub-V4011/sub-V4011_ses-20190923T132320_image.nwb: 2 issues
+2026-12-13 06:47:42,841 [    INFO] [168/494] sub-V4011/sub-V4011_ses-20190925T122914_image.nwb: 2 issues
+2026-12-13 06:47:43,661 [    INFO] [169/494] sub-V4011/sub-V4011_ses-20190920T132753_image.nwb: 2 issues
+2026-12-13 06:47:44,496 [    INFO] [170/494] sub-V4011/sub-V4011_ses-20190927T121022_obj-i0laen_image.nwb: 2 issues
+2026-12-13 06:47:44,510 [    INFO] [171/494] sub-V4011/sub-V4011_ses-20190918T162157_image.nwb: 3 issues
+2026-12-13 06:47:45,243 [    INFO] [172/494] sub-V3878/sub-V3878_ses-20190907T154117_image.nwb: 2 issues
+2026-12-13 06:47:45,309 [    INFO] [173/494] sub-V4011/sub-V4011_ses-20190918T100326_image.nwb: 2 issues
+2026-12-13 06:47:45,782 [    INFO] [174/494] sub-V3878/sub-V3878_ses-20190903T095240_image.nwb: 2 issues
+2026-12-13 06:47:47,849 [    INFO] [175/494] sub-V3878/sub-V3878_ses-20190909T123911_image.nwb: 2 issues
+2026-12-13 06:47:49,187 [    INFO] [176/494] sub-V3878/sub-V3878_ses-20190905T114107_image.nwb: 2 issues
+2026-12-13 06:47:50,202 [    INFO] [177/494] sub-V3878/sub-V3878_ses-20190911T132939_obj-6k2fn5_image.nwb: 2 issues
+2026-12-13 06:47:51,745 [    INFO] [178/494] sub-V3878/sub-V3878_ses-20190911T132939_obj-16cayc1_image.nwb: 2 issues
+2026-12-13 06:47:52,624 [    INFO] [179/494] sub-V6413/sub-V6413_ses-20200820T125500_image.nwb: 2 issues
+2026-12-13 06:47:52,679 [    INFO] [180/494] sub-V6413/sub-V6413_ses-20200823T140215_image.nwb: 2 issues
+2026-12-13 06:47:52,936 [    INFO] [181/494] sub-V6413/sub-V6413_ses-20200827T134713_image.nwb: 2 issues
+2026-12-13 06:47:52,975 [    INFO] [182/494] sub-V3878/sub-V3878_ses-20190903T163223_image.nwb: 3 issues
+2026-12-13 06:47:53,956 [    INFO] [183/494] sub-V6413/sub-V6413_ses-20200818T182746_image.nwb: 3 issues
+2026-12-13 06:47:55,856 [    INFO] [184/494] sub-V6413/sub-V6413_ses-20200818T100722_image.nwb: 2 issues
+2026-12-13 06:47:56,443 [    INFO] [185/494] sub-V6413/sub-V6413_ses-20200825T132316_image.nwb: 2 issues
+2026-12-13 06:47:58,593 [    INFO] [186/494] sub-V6413/sub-V6413_ses-20200818T161042_image.nwb: 2 issues
+2026-12-13 06:48:00,976 [    INFO] [187/494] sub-V3977/sub-V3977_ses-20191002T160832_image.nwb: 2 issues
+2026-12-13 06:48:01,374 [    INFO] [188/494] sub-V3977/sub-V3977_ses-20190921T151055_image.nwb: 2 issues
+2026-12-13 06:48:01,461 [    INFO] [189/494] sub-V3977/sub-V3977_ses-20190927T145657_image.nwb: 2 issues
+2026-12-13 06:48:01,504 [    INFO] [190/494] sub-V3977/sub-V3977_ses-20190919T113224_image.nwb: 2 issues
+2026-12-13 06:48:01,792 [    INFO] [191/494] sub-V8540/sub-V8540_ses-20201120T161203_image.nwb: 3 issues
+2026-12-13 06:48:02,303 [    INFO] [192/494] sub-V8540/sub-V8540_ses-20201129T155848_image.nwb: 2 issues
+2026-12-13 06:48:03,176 [    INFO] [193/494] sub-V8540/sub-V8540_ses-20201124T172133_image.nwb: 2 issues
+2026-12-13 06:48:04,553 [    INFO] [194/494] sub-V8540/sub-V8540_ses-20201120T095808_image.nwb: 2 issues
+2026-12-13 06:48:08,039 [    INFO] [195/494] sub-V8540/sub-V8540_ses-20201127T163147_image.nwb: 2 issues
+2026-12-13 06:48:08,653 [    INFO] [196/494] sub-V8540/sub-V8540_ses-20201122T152703_image.nwb: 2 issues
+2026-12-13 06:48:09,282 [    INFO] [197/494] sub-V3583/sub-V3583_ses-20190729T130844_image.nwb: 2 issues
+2026-12-13 06:48:09,926 [    INFO] [198/494] sub-V3583/sub-V3583_ses-20190725T095052_image.nwb: 2 issues
+2026-12-13 06:48:10,153 [    INFO] [199/494] sub-V3583/sub-V3583_ses-20190802T135132_image.nwb: 2 issues
+2026-12-13 06:48:10,263 [    INFO] [200/494] sub-V3583/sub-V3583_ses-20190731T131621_image.nwb: 2 issues
+2026-12-13 06:48:10,344 [    INFO] [201/494] sub-V3583/sub-V3583_ses-20190727T132526_image.nwb: 2 issues
+2026-12-13 06:48:11,989 [    INFO] [202/494] sub-V4064/sub-V4064_ses-20190925T140442_image.nwb: 2 issues
+2026-12-13 06:48:15,367 [    INFO] [203/494] sub-V4064/sub-V4064_ses-20190919T161504_image.nwb: 3 issues
+2026-12-13 06:48:16,007 [    INFO] [204/494] sub-V4064/sub-V4064_ses-20190927T123845_image.nwb: 2 issues
+2026-12-13 06:48:16,193 [    INFO] [205/494] sub-V4064/sub-V4064_ses-20190923T153646_image.nwb: 2 issues
+2026-12-13 06:48:16,719 [    INFO] [206/494] sub-V4064/sub-V4064_ses-20190919T093512_image.nwb: 3 issues
+2026-12-13 06:48:17,546 [    INFO] [207/494] sub-B1669/sub-B1669_ses-20210613T142910_image.nwb: 2 issues
+2026-12-13 06:48:17,905 [    INFO] [208/494] sub-B1669/sub-B1669_ses-20210603T144054_image.nwb: 2 issues
+2026-12-13 06:48:18,021 [    INFO] [209/494] sub-B1669/sub-B1669_ses-20210606T131513_image.nwb: 3 issues
+2026-12-13 06:48:19,900 [    INFO] [210/494] sub-B1669/sub-B1669_ses-20210610T122920_image.nwb: 2 issues
+2026-12-13 06:48:22,778 [    INFO] [211/494] sub-B1669/sub-B1669_ses-20210608T145510_image.nwb: 2 issues
+2026-12-13 06:48:22,901 [    INFO] [212/494] sub-B1669/sub-B1669_ses-20210601T095529_image.nwb: 2 issues
+2026-12-13 06:48:23,481 [    INFO] [213/494] sub-V5457/sub-V5457_ses-20200228T134825_image.nwb: 2 issues
+2026-12-13 06:48:24,367 [    INFO] [214/494] sub-V5457/sub-V5457_ses-20200226T144856_image.nwb: 2 issues
+2026-12-13 06:48:24,830 [    INFO] [215/494] sub-V5457/sub-V5457_ses-20200303T140308_image.nwb: 2 issues
+2026-12-13 06:48:24,849 [    INFO] [216/494] sub-V5457/sub-V5457_ses-20200221T104535_image.nwb: 2 issues
+2026-12-13 06:48:25,250 [    INFO] [217/494] sub-V5457/sub-V5457_ses-20200224T155152_image.nwb: 3 issues
+2026-12-13 06:48:26,816 [    INFO] [218/494] sub-V5457/sub-V5457_ses-20200219T123540_image.nwb: 2 issues
+2026-12-13 06:48:28,185 [    INFO] [219/494] sub-V9936/sub-V9936_ses-20201005T152629_obj-jdmgb_image.nwb: 2 issues
+2026-12-13 06:48:29,749 [    INFO] [220/494] sub-V9936/sub-V9936_ses-20200923T111717_image.nwb: 2 issues
+2026-12-13 06:48:30,238 [    INFO] [221/494] sub-V9936/sub-V9936_ses-20201002T145243_image.nwb: 2 issues
+2026-12-13 06:48:30,873 [    INFO] [222/494] sub-V9936/sub-V9936_ses-20201005T152629_obj-2qqi1j_image.nwb: 2 issues
+2026-12-13 06:48:31,952 [    INFO] [223/494] sub-V9936/sub-V9936_ses-20200930T143851_image.nwb: 2 issues
+2026-12-13 06:48:32,001 [    INFO] [224/494] sub-V9936/sub-V9936_ses-20200928T155726_image.nwb: 3 issues
+2026-12-13 06:48:32,165 [    INFO] [225/494] sub-V9936/sub-V9936_ses-20200925T150812_image.nwb: 2 issues
+2026-12-13 06:48:33,686 [    INFO] [226/494] sub-V5161/sub-V5161_ses-20200113T115148_obj-a076dg_image.nwb: 3 issues
+2026-12-13 06:48:35,992 [    INFO] [227/494] sub-V5161/sub-V5161_ses-20200115T140105_image.nwb: 2 issues
+2026-12-13 06:48:36,896 [    INFO] [228/494] sub-V5161/sub-V5161_ses-20200120T122547_image.nwb: 2 issues
+2026-12-13 06:48:37,331 [    INFO] [229/494] sub-V5161/sub-V5161_ses-20200110T105905_image.nwb: 2 issues
+2026-12-13 06:48:37,534 [    INFO] [230/494] sub-V5161/sub-V5161_ses-20200108T092930_image.nwb: 2 issues
+2026-12-13 06:48:38,874 [    INFO] [231/494] sub-V5161/sub-V5161_ses-20200117T131418_image.nwb: 2 issues
+2026-12-13 06:48:39,942 [    INFO] [232/494] sub-V8547/sub-V8547_ses-20201119T100056_image.nwb: 2 issues
+2026-12-13 06:48:40,593 [    INFO] [233/494] sub-V5161/sub-V5161_ses-20200113T115148_obj-7ck4nc_image.nwb: 3 issues
+2026-12-13 06:48:40,727 [    INFO] [234/494] sub-V8547/sub-V8547_ses-20201127T190405_image.nwb: 2 issues
+2026-12-13 06:48:42,533 [    INFO] [235/494] sub-V8547/sub-V8547_ses-20201123T123546_image.nwb: 2 issues
+2026-12-13 06:48:43,704 [    INFO] [236/494] sub-V8547/sub-V8547_ses-20201121T140835_image.nwb: 2 issues
+2026-12-13 06:48:45,110 [    INFO] [237/494] sub-V8547/sub-V8547_ses-20201119T161322_image.nwb: 3 issues
+2026-12-13 06:48:45,297 [    INFO] [238/494] sub-V8547/sub-V8547_ses-20201125T122215_image.nwb: 2 issues
+2026-12-13 06:48:46,044 [    INFO] [239/494] sub-V9935/sub-V9935_ses-20200930T125343_image.nwb: 2 issues
+2026-12-13 06:48:46,889 [    INFO] [240/494] sub-V9935/sub-V9935_ses-20200928T123945_image.nwb: 3 issues
+2026-12-13 06:48:48,124 [    INFO] [241/494] sub-V9935/sub-V9935_ses-20201002T125905_image.nwb: 2 issues
+2026-12-13 06:48:48,381 [    INFO] [242/494] sub-V9935/sub-V9935_ses-20201005T143449_image.nwb: 2 issues
+2026-12-13 06:48:48,485 [    INFO] [243/494] sub-B1661/sub-B1661_ses-20210607T122703_image/08305310-f9b2-48d2-bbf4-75ba5d729bfe_external_file_0.avi: OK
+2026-12-13 06:48:49,129 [    INFO] [244/494] sub-V9935/sub-V9935_ses-20200923T102200_image.nwb: 2 issues
+2026-12-13 06:48:49,296 [    INFO] [245/494] sub-B1661/sub-B1661_ses-20210531T155412_image/baa5ba4c-5cef-4c0a-9905-abb0ff062a91_external_file_0.avi: OK
+2026-12-13 06:48:50,360 [    INFO] [246/494] sub-V9935/sub-V9935_ses-20200925T141341_image.nwb: 2 issues
+2026-12-13 06:48:50,507 [    INFO] [247/494] sub-B1661/sub-B1661_ses-20210602T131603_image/27a545df-1994-4efc-b36a-a940d00af573_external_file_0.avi: OK
+2026-12-13 06:48:52,071 [    INFO] [248/494] sub-V3950/sub-V3950_ses-20190904T140235_image.nwb: 2 issues
+2026-12-13 06:48:52,183 [    INFO] [249/494] sub-B1661/sub-B1661_ses-20210604T132731_image/21d57590-d99f-4ea3-bc74-5bad2f707735_external_file_0.avi: OK
+2026-12-13 06:48:52,651 [    INFO] [250/494] sub-V3950/sub-V3950_ses-20190909T142119_image.nwb: 3 issues
+2026-12-13 06:48:52,716 [    INFO] [251/494] sub-B1661/sub-B1661_ses-20210610T160656_image/b635ceed-2e06-4b31-98ca-9204734a9d28_external_file_0.avi: OK
+2026-12-13 06:48:52,717 [    INFO] [252/494] sub-V3950/sub-V3950_ses-20190911T142604_image.nwb: 2 issues
+2026-12-13 06:48:52,776 [    INFO] [253/494] sub-B1661/sub-B1661_ses-20210531T092540_image/4738f2a3-4093-442e-a101-bbc11f3d756c_external_file_0.avi: OK
+2026-12-13 06:48:53,391 [    INFO] [254/494] sub-V3950/sub-V3950_ses-20190906T112347_image.nwb: 3 issues
+2026-12-13 06:48:53,443 [    INFO] [255/494] sub-B1664/sub-B1664_ses-20210531T101423_image/12137cca-ca50-476b-a679-940b88aed4d9_external_file_0.avi: OK
+2026-12-13 06:48:53,870 [    INFO] [256/494] sub-V3950/sub-V3950_ses-20190916T142610_image.nwb: 2 issues
+2026-12-13 06:48:53,924 [    INFO] [257/494] sub-B1664/sub-B1664_ses-20210611T172316_image/8a00ace1-19bd-4ef3-bf77-1f43d2cb7730_external_file_0.avi: OK
+2026-12-13 06:48:54,812 [    INFO] [258/494] sub-V3950/sub-V3950_ses-20190913T132655_image.nwb: 2 issues
+2026-12-13 06:48:54,864 [    INFO] [259/494] sub-B1664/sub-B1664_ses-20210609T130710_image/fa0dab0f-5710-46e5-ae14-cde2eff9ac54_external_file_0.avi: OK
+2026-12-13 06:48:54,915 [    INFO] [260/494] sub-B1664/sub-B1664_ses-20210605T140531_image/ef90f260-1222-43ac-b059-333f392228b1_external_file_0.avi: OK
+2026-12-13 06:48:54,964 [    INFO] [261/494] sub-B1664/sub-B1664_ses-20210607T141712_image/938f98e3-af91-4d26-ab0d-b57e2a2a8096_external_file_0.avi: OK
+2026-12-13 06:48:55,012 [    INFO] [262/494] sub-B1664/sub-B1664_ses-20210602T141438_image/23b1c20e-e24f-4ba1-b4c4-7b1e08d46355_external_file_0.avi: OK
+2026-12-13 06:48:55,059 [    INFO] [263/494] sub-V5168/sub-V5168_ses-20200108T102118_image/33c8ce03-3dae-4a52-a6ed-8ceaf56753d6_external_file_0.avi: OK
+2026-12-13 06:48:55,109 [    INFO] [264/494] sub-V5168/sub-V5168_ses-20200120T125915_image/af8d3245-d4b8-4b5d-962d-cd215a3558db_external_file_0.avi: OK
+2026-12-13 06:48:55,157 [    INFO] [265/494] sub-V5168/sub-V5168_ses-20200110T115127_image/dd4e3bed-459a-4cc7-afdc-35537f89f331_external_file_0.avi: OK
+2026-12-13 06:48:55,205 [    INFO] [266/494] sub-V5168/sub-V5168_ses-20200113T152017_image/ef6469c0-8a57-4950-aec5-369f253690bf_external_file_0.avi: OK
+2026-12-13 06:48:55,251 [    INFO] [267/494] sub-V5168/sub-V5168_ses-20200115T154635_image/b84d5949-4b26-449a-9d14-f1d8e77bcd97_external_file_0.avi: OK
+2026-12-13 06:48:55,301 [    INFO] [268/494] sub-V5168/sub-V5168_ses-20200117T145319_image/9fff7565-4d10-4761-86e9-7a7c146b2c3e_external_file_0.avi: OK
+2026-12-13 06:48:55,349 [    INFO] [269/494] sub-V6077/sub-V6077_ses-20200624T122811_image/95922deb-91d5-49b3-9d4b-13869d7a44b2_external_file_0.avi: OK
+2026-12-13 06:48:55,398 [    INFO] [270/494] sub-V6077/sub-V6077_ses-20200629T122157_image/73e1e6c6-e903-47c8-a5b9-33b5a13ed04c_external_file_0.avi: OK
+2026-12-13 06:48:55,447 [    INFO] [271/494] sub-V6077/sub-V6077_ses-20200616T104125_image/883f8d18-1b77-4345-a64d-5fa4420e6100_external_file_0.avi: OK
+2026-12-13 06:48:55,496 [    INFO] [272/494] sub-V6077/sub-V6077_ses-20200626T120402_image/d6236e58-0437-4568-8a06-b1038ca964c5_external_file_0.avi: OK
+2026-12-13 06:48:55,541 [    INFO] [273/494] sub-V6077/sub-V6077_ses-20200618T101315_image/8f782721-287e-40ac-879f-edbd928f95ec_external_file_0.avi: OK
+2026-12-13 06:48:55,586 [    INFO] [274/494] sub-V6077/sub-V6077_ses-20200621T130144_image/a3c8e34d-74e7-4b01-8c15-2996c3429825_external_file_0.avi: OK
+2026-12-13 06:48:55,632 [    INFO] [275/494] sub-V3580/sub-V3580_ses-20190724T095033_image/5417a370-a4bc-4c11-a41b-933c451bbed1_external_file_0.avi: OK
+2026-12-13 06:48:55,678 [    INFO] [276/494] sub-V3580/sub-V3580_ses-20190724T163611_image/3173acb0-10cd-4985-893a-b432b32294c3_external_file_0.avi: OK
+2026-12-13 06:48:55,723 [    INFO] [277/494] sub-V1259/sub-V1259_ses-20181207T194651_image/4efceeb7-6f8a-455f-b222-2efd68e5c407_external_file_0.avi: OK
+2026-12-13 06:48:55,768 [    INFO] [278/494] sub-V1259/sub-V1259_ses-20181205T134535_image/bbe76bc2-f7ca-4db2-ade6-3eaa2df4e83b_external_file_0.avi: OK
+2026-12-13 06:48:55,814 [    INFO] [279/494] sub-V4058/sub-V4058_ses-20191001T074904_image/6b2b6958-bbf1-456a-ab4e-c782bb75a342_external_file_0.avi: OK
+2026-12-13 06:48:55,860 [    INFO] [280/494] sub-V4058/sub-V4058_ses-20191001T140326_obj-1bl8gsh_image/0092dd5e-5e16-4d1a-a4ea-30b275b29cc7_external_file_0.avi: OK
+2026-12-13 06:48:55,906 [    INFO] [281/494] sub-V4058/sub-V4058_ses-20191003T141338_image/3e473812-5f55-4702-beb7-0e975f9a225c_external_file_0.avi: OK
+2026-12-13 06:48:55,953 [    INFO] [282/494] sub-V4058/sub-V4058_ses-20191005T173228_image/6d7cb388-fe77-42a9-b561-bbd2da3c49a5_external_file_0.avi: OK
+2026-12-13 06:48:56,001 [    INFO] [283/494] sub-V4058/sub-V4058_ses-20191009T145534_image/ca400e50-362d-4e02-b62d-e1358a14ad5f_external_file_0.avi: OK
+2026-12-13 06:48:56,051 [    INFO] [284/494] sub-V4058/sub-V4058_ses-20191007T120405_image/30cb3a1c-bd2c-4e28-ad93-5a4ac63d65f5_external_file_0.avi: OK
+2026-12-13 06:48:56,100 [    INFO] [285/494] sub-V3812/sub-V3812_ses-20190817T142507_image/3aac44f4-cdb2-48a9-941c-3ac44c892100_external_file_0.avi: OK
+2026-12-13 06:48:56,148 [    INFO] [286/494] sub-V3812/sub-V3812_ses-20190815T102154_image/a746e6d9-4b61-4a04-bfab-03757b247ec6_external_file_0.avi: OK
+2026-12-13 06:48:56,195 [    INFO] [287/494] sub-V3812/sub-V3812_ses-20190815T171202_image/af03eb4a-edea-4137-a891-985bed15e7de_external_file_0.avi: OK
+2026-12-13 06:48:56,243 [    INFO] [288/494] sub-V3812/sub-V3812_ses-20190823T125523_image/6d306b0f-0f62-4b0d-9950-a845c6533399_external_file_0.avi: OK
+2026-12-13 06:48:56,290 [    INFO] [289/494] sub-V3812/sub-V3812_ses-20190821T140440_image/c9a3ce11-0023-407c-930d-b95c5acf7812_external_file_0.avi: OK
+2026-12-13 06:48:56,338 [    INFO] [290/494] sub-V3812/sub-V3812_ses-20190819T150010_image/e5b76168-3934-4e3d-a9d6-ada7b469a1a0_external_file_0.avi: OK
+2026-12-13 06:48:56,386 [    INFO] [291/494] sub-V3975/sub-V3975_ses-20190919T103223_image/ece708cf-c8d2-4e78-b376-56c462c58b4c_external_file_0.avi: OK
+2026-12-13 06:48:56,435 [    INFO] [292/494] sub-V3975/sub-V3975_ses-20190924T124843_image/245b6f9c-36dc-46f0-899f-3e489b7b40c0_external_file_0.avi: OK
+2026-12-13 06:48:56,485 [    INFO] [293/494] sub-V3975/sub-V3975_ses-20190930T125228_image/6173c388-846d-4dce-96b2-af14a99ea8af_external_file_0.avi: OK
+2026-12-13 06:48:56,533 [    INFO] [294/494] sub-V3975/sub-V3975_ses-20191002T164517_image/f307e6b9-74e7-4d41-a36c-99d0402670e1_external_file_0.avi: OK
+2026-12-13 06:48:56,581 [    INFO] [295/494] sub-V3975/sub-V3975_ses-20190921T142724_image/3ff498e0-f324-47eb-abb9-787061d7d4ce_external_file_0.avi: OK
+2026-12-13 06:48:56,629 [    INFO] [296/494] sub-V3975/sub-V3975_ses-20190927T131134_image/3b199373-b30f-42f8-b629-e2e86cb85de2_external_file_0.avi: OK
+2026-12-13 06:48:56,674 [    INFO] [297/494] sub-V8546/sub-V8546_ses-20201124T153853_image/0afd44e5-ddcd-4a4f-a1c5-be69e90b4ad6_external_file_0.avi: OK
+2026-12-13 06:48:56,723 [    INFO] [298/494] sub-V8546/sub-V8546_ses-20201122T133953_image/5fe79e96-67e5-45e7-b5d1-c16e0e807819_external_file_0.avi: OK
+2026-12-13 06:48:56,772 [    INFO] [299/494] sub-V8546/sub-V8546_ses-20201120T135404_image/025495db-865c-42a6-a273-444f7836d551_external_file_0.avi: OK
+2026-12-13 06:48:56,818 [    INFO] [300/494] sub-V8546/sub-V8546_ses-20201127T182256_image/c36c93cb-ae2c-49ca-a90c-f6c8ec29fc1f_external_file_0.avi: OK
+2026-12-13 06:48:56,868 [    INFO] [301/494] sub-V8546/sub-V8546_ses-20201118T160119_image/37016d31-fc3e-4a17-abbc-84e577896657_external_file_0.avi: OK
+2026-12-13 06:48:56,915 [    INFO] [302/494] sub-V8546/sub-V8546_ses-20201118T092911_image/30b5b761-f269-4b29-8a6f-263cfa5d0962_external_file_0.avi: OK
+2026-12-13 06:48:56,962 [    INFO] [303/494] sub-V4494/sub-V4494_ses-20191113T090737_image/03c06c56-16fb-4742-aae7-56563b4655fd_external_file_0.avi: OK
+2026-12-13 06:48:57,010 [    INFO] [304/494] sub-V4494/sub-V4494_ses-20191118T165924_image/133e508f-1b31-4151-ba7d-2a8e15ccc5ed_external_file_0.avi: OK
+2026-12-13 06:48:57,054 [    INFO] [305/494] sub-V4494/sub-V4494_ses-20191120T125739_image/5c85f0fa-b70b-4125-92ee-c2fe35bf6d49_external_file_0.avi: OK
+2026-12-13 06:48:57,104 [    INFO] [306/494] sub-V4494/sub-V4494_ses-20191115T113427_image/57d8be77-62a2-4dd5-82c6-da3246c16f95_external_file_0.avi: OK
+2026-12-13 06:48:57,152 [    INFO] [307/494] sub-V4494/sub-V4494_ses-20191113T153158_image/a573b15f-1c05-4ba3-a45b-2fbf7467b2bd_external_file_0.avi: OK
+2026-12-13 06:48:57,198 [    INFO] [308/494] sub-V4494/sub-V4494_ses-20191122T161109_image/b2a29b36-eaa4-4533-8492-43987d0ae30e_external_file_0.avi: OK
+2026-12-13 06:48:57,247 [    INFO] [309/494] sub-V4528/sub-V4528_ses-20191115T123015_image/c9336f08-42da-43b0-aae0-e62b374d89b5_external_file_0.avi: OK
+2026-12-13 06:48:57,292 [    INFO] [310/494] sub-V4528/sub-V4528_ses-20191111T162731_image/84e7bb97-61d9-4486-9dc4-f862f1023243_external_file_0.avi: OK
+2026-12-13 06:48:57,341 [    INFO] [311/494] sub-V4528/sub-V4528_ses-20191111T095223_image/7c70a639-6be3-4a39-91b2-05af6dd03c84_external_file_0.avi: OK
+2026-12-13 06:48:57,391 [    INFO] [312/494] sub-V4528/sub-V4528_ses-20191120T121819_image/837eb323-8b41-4689-9ee3-96440926025b_external_file_0.avi: OK
+2026-12-13 06:48:57,441 [    INFO] [313/494] sub-V4528/sub-V4528_ses-20191118T151843_image/9406f553-d76e-4e51-87f3-b2f920d19529_external_file_0.avi: OK
+2026-12-13 06:48:57,489 [    INFO] [314/494] sub-V4528/sub-V4528_ses-20191113T121905_image/728762c5-ca60-45c5-9588-a37391a60ac1_external_file_0.avi: OK
+2026-12-13 06:48:57,537 [    INFO] [315/494] sub-V4480/sub-V4480_ses-20191114T131118_image/08df9e52-0f7a-40c5-8e54-4e9728d380b6_external_file_0.avi: OK
+2026-12-13 06:48:57,583 [    INFO] [316/494] sub-V4480/sub-V4480_ses-20191110T155734_image/55a2ca2c-cc87-4ff6-a732-cddfe65747e2_external_file_0.avi: OK
+2026-12-13 06:48:57,632 [    INFO] [317/494] sub-V4480/sub-V4480_ses-20191108T102213_image/cae16386-18d1-47ae-9af8-2f96706a5387_external_file_0.avi: OK
+2026-12-13 06:48:57,677 [    INFO] [318/494] sub-V4480/sub-V4480_ses-20191106T161639_image/20e1f6b2-95a0-48fa-8069-74c7d63309f3_external_file_0.avi: OK
+2026-12-13 06:48:57,723 [    INFO] [319/494] sub-V4480/sub-V4480_ses-20191106T095058_image/adadd278-dfe8-49ad-95d8-39de6351875a_external_file_0.avi: OK
+2026-12-13 06:48:57,771 [    INFO] [320/494] sub-V4480/sub-V4480_ses-20191112T143423_image/78689efb-f42f-442f-b513-4f2261492bde_external_file_0.avi: OK
+2026-12-13 06:48:57,822 [    INFO] [321/494] sub-V6403/sub-V6403_ses-20200819T135754_image/70f3c290-9e02-4eb7-82fd-4b727dfa72fc_external_file_0.avi: OK
+2026-12-13 06:48:57,873 [    INFO] [322/494] sub-V6403/sub-V6403_ses-20200825T160639_image/a2056b24-9d99-43cf-afd4-10d3b13a94e2_external_file_0.avi: OK
+2026-12-13 06:48:57,923 [    INFO] [323/494] sub-V6403/sub-V6403_ses-20200817T163107_image/615a02af-b3bc-4a81-b471-7c9c8a6ee9da_external_file_0.avi: OK
+2026-12-13 06:48:57,971 [    INFO] [324/494] sub-V6403/sub-V6403_ses-20200823T173706_image/dd134069-977a-4b76-a36e-6dcd0b12f1c2_external_file_0.avi: OK
+2026-12-13 06:48:58,020 [    INFO] [325/494] sub-V6403/sub-V6403_ses-20200821T144217_image/afa6358f-8776-448c-a90e-4e372e5c4b3e_external_file_0.avi: OK
+2026-12-13 06:48:58,068 [    INFO] [326/494] sub-V6403/sub-V6403_ses-20200817T101807_image/7bfabd9c-43c6-4d4c-8168-16a1c9ecb0ed_external_file_0.avi: OK
+2026-12-13 06:48:58,113 [    INFO] [327/494] sub-B1627/sub-B1627_ses-20210608T170620_image/f258fb93-de36-45e4-b1f6-35d701df4455_external_file_0.avi: OK
+2026-12-13 06:48:58,160 [    INFO] [328/494] sub-B1627/sub-B1627_ses-20210610T140524_image/e017bc03-ce3d-4d69-aff8-7cc366b5f0a6_external_file_0.avi: OK
+2026-12-13 06:48:58,207 [    INFO] [329/494] sub-B1627/sub-B1627_ses-20210601T104925_image/8a7b7eb3-9e51-4ebd-9727-3f34889d5188_external_file_0.avi: OK
+2026-12-13 06:48:58,258 [    INFO] [330/494] sub-B1627/sub-B1627_ses-20210606T163057_image/8406ba66-13cf-49d4-a6a6-c9723c738abd_external_file_0.avi: OK
+2026-12-13 06:48:58,308 [    INFO] [331/494] sub-B1627/sub-B1627_ses-20210613T152207_image/8cad98ef-3a64-4fd2-bf50-9dda42b552ce_external_file_0.avi: OK
+2026-12-13 06:48:58,356 [    INFO] [332/494] sub-B1627/sub-B1627_ses-20210603T153315_image/bdc227ab-632c-48ac-9368-e4741e1267d8_external_file_0.avi: OK
+2026-12-13 06:48:58,404 [    INFO] [333/494] sub-V5678/sub-V5678_ses-20200328T133251_image/e83b8d5b-ac3a-4b1e-b420-a6c9da1eb659_external_file_0.avi: OK
+2026-12-13 06:48:58,453 [    INFO] [334/494] sub-V5678/sub-V5678_ses-20200330T174203_image/3c8aa08f-59d7-40eb-aef7-8b697eef92dd_external_file_0.avi: OK
+2026-12-13 06:48:58,499 [    INFO] [335/494] sub-V5678/sub-V5678_ses-20200326T163258_image/13df078d-45a2-4a0c-bdca-70bf76e081fb_external_file_0.avi: OK
+2026-12-13 06:48:58,547 [    INFO] [336/494] sub-V5678/sub-V5678_ses-20200401T170437_image/573381be-c7af-4935-ac35-ee4a9f087a4a_external_file_0.avi: OK
+2026-12-13 06:48:58,594 [    INFO] [337/494] sub-V5678/sub-V5678_ses-20200326T101027_image/60a32070-340e-4f62-8659-abac43fb80c0_external_file_0.avi: OK
+2026-12-13 06:48:58,641 [    INFO] [338/494] sub-V5678/sub-V5678_ses-20200403T151633_image/3af5d88f-1e7d-435e-adfd-a984c08ead83_external_file_0.avi: OK
+2026-12-13 06:48:58,688 [    INFO] [339/494] sub-V6078/sub-V6078_ses-20200618T091318_image/10f8bd6b-c45c-44be-bf44-4573a04a54cc_external_file_0.avi: OK
+2026-12-13 06:48:58,735 [    INFO] [340/494] sub-V6078/sub-V6078_ses-20200625T143652_image/6decf798-3023-4a04-a753-5d0c7b47c498_external_file_0.avi: OK
+2026-12-13 06:48:58,780 [    INFO] [341/494] sub-V6078/sub-V6078_ses-20200627T122959_image/0942c15b-b0a1-41ed-a218-9570a166e2df_external_file_0.avi: OK
+2026-12-13 06:48:58,828 [    INFO] [342/494] sub-V6078/sub-V6078_ses-20200623T124450_image/9c89ce88-5d12-4f50-a44b-60eb5e03f182_external_file_0.avi: OK
+2026-12-13 06:48:58,873 [    INFO] [343/494] sub-V6078/sub-V6078_ses-20200620T132125_image/11741572-2eac-4bd3-a1e8-5b55564e44a6_external_file_0.avi: OK
+2026-12-13 06:48:58,921 [    INFO] [344/494] sub-V6078/sub-V6078_ses-20200629T143417_image/d66a0865-e4fd-4e5a-94bf-7f3dd3bf906a_external_file_0.avi: OK
+2026-12-13 06:48:58,969 [    INFO] [345/494] sub-V3974/sub-V3974_ses-20191004T155338_image/072f4812-4f56-45bc-81b4-b149bd81fad3_external_file_0.avi: OK
+2026-12-13 06:48:59,016 [    INFO] [346/494] sub-V3974/sub-V3974_ses-20190930T162428_image/d95c608b-8ee2-4112-ae8b-09de5283f9c7_external_file_0.avi: OK
+2026-12-13 06:48:59,065 [    INFO] [347/494] sub-V3974/sub-V3974_ses-20190923T123114_image/1edf969e-e09c-430e-897f-48c515422387_external_file_0.avi: OK
+2026-12-13 06:48:59,112 [    INFO] [348/494] sub-V3974/sub-V3974_ses-20190925T114308_image/76b11418-c159-4372-a038-585ed470b044_external_file_0.avi: OK
+2026-12-13 06:48:59,161 [    INFO] [349/494] sub-V3974/sub-V3974_ses-20190928T183446_image/03d47713-02bf-4b29-a65f-b76eb9df7fba_external_file_0.avi: OK
+2026-12-13 06:48:59,208 [    INFO] [350/494] sub-V3974/sub-V3974_ses-20191002T142406_image/b7eadc16-b62a-4dca-b4ed-5584c204be81_external_file_0.avi: OK
+2026-12-13 06:48:59,256 [    INFO] [351/494] sub-V2210/sub-V2210_ses-20190227T154748_image/b9936085-ac7e-4836-bdbe-eb995c09842f_external_file_0.avi: OK
+2026-12-13 06:48:59,302 [    INFO] [352/494] sub-V2210/sub-V2210_ses-20190218T142550_image/140ea16a-05a2-4d28-959a-24fffe75cc23_external_file_0.avi: OK
+2026-12-13 06:48:59,349 [    INFO] [353/494] sub-V2210/sub-V2210_ses-20190223T163756_image/4dc01691-9d04-4295-ae3e-d038647e6ef3_external_file_0.avi: OK
+2026-12-13 06:48:59,396 [    INFO] [354/494] sub-V2210/sub-V2210_ses-20190220T134201_image/de7e4650-bb9c-4276-a59d-5295f459fa02_external_file_0.avi: OK
+2026-12-13 06:48:59,443 [    INFO] [355/494] sub-V5456/sub-V5456_ses-20200303T132927_image/9b4de1fc-72ad-40ce-95e2-d5d2ad57386c_external_file_0.avi: OK
+2026-12-13 06:48:59,491 [    INFO] [356/494] sub-V5456/sub-V5456_ses-20200228T121857_image/4fc6e702-662a-4b0c-90f9-1964f53b6bb6_external_file_0.avi: OK
+2026-12-13 06:48:59,538 [    INFO] [357/494] sub-V5456/sub-V5456_ses-20200221T115505_image/4490c800-0d67-423b-a723-08f9196d952d_external_file_0.avi: OK
+2026-12-13 06:48:59,585 [    INFO] [358/494] sub-V5456/sub-V5456_ses-20200224T121344_image/b5e9a56e-6d46-443d-94f7-303afc4d9d16_external_file_0.avi: OK
+2026-12-13 06:48:59,629 [    INFO] [359/494] sub-V5456/sub-V5456_ses-20200226T125935_image/5b642867-d4c3-42fc-bcea-aed4d865de74_external_file_0.avi: OK
+2026-12-13 06:48:59,676 [    INFO] [360/494] sub-V5456/sub-V5456_ses-20200219T100520_image/d49922be-601a-4a08-900c-411e554f8509_external_file_0.avi: OK
+2026-12-13 06:48:59,722 [    INFO] [361/494] sub-V6080/sub-V6080_ses-20200627T141523_image/463ee317-04c8-499f-a62d-1ed77d827a05_external_file_0.avi: OK
+2026-12-13 06:48:59,769 [    INFO] [362/494] sub-V6080/sub-V6080_ses-20200625T125339_image/977ad716-6c27-4294-845b-36fc91dbba3f_external_file_0.avi: OK
+2026-12-13 06:48:59,816 [    INFO] [363/494] sub-V6080/sub-V6080_ses-20200623T161241_image/260f7610-9853-4c4d-ae39-6dabf309123e_external_file_0.avi: OK
+2026-12-13 06:48:59,863 [    INFO] [364/494] sub-V6080/sub-V6080_ses-20200621T163304_image/0eba5c0c-4457-48ab-95ab-405d99e0748f_external_file_0.avi: OK
+2026-12-13 06:48:59,910 [    INFO] [365/494] sub-V6080/sub-V6080_ses-20200616T114421_image/afaf0e18-669e-4c1d-b2be-6e31e53d57ec_external_file_0.avi: OK
+2026-12-13 06:48:59,955 [    INFO] [366/494] sub-V6080/sub-V6080_ses-20200618T111741_image/c6b1514d-ba82-4a2d-9416-d587ec78a76f_external_file_0.avi: OK
+2026-12-13 06:49:00,004 [    INFO] [367/494] sub-V4112/sub-V4112_ses-20190920T123342_image/deee43b2-f5ba-423e-ace7-3ba6829e01ef_external_file_0.avi: OK
+2026-12-13 06:49:00,054 [    INFO] [368/494] sub-V4112/sub-V4112_ses-20190925T154653_image/cccfa452-2789-40aa-b5fb-57ae018a8066_external_file_0.avi: OK
+2026-12-13 06:49:00,101 [    INFO] [369/494] sub-V4112/sub-V4112_ses-20190930T121043_image/ff1c67ef-0468-4834-b880-3d8d9b994177_external_file_0.avi: OK
+2026-12-13 06:49:00,151 [    INFO] [370/494] sub-V4112/sub-V4112_ses-20190923T174343_image/d5ec8e80-c8bc-4476-aca3-aa4b22b78b6e_external_file_0.avi: OK
+2026-12-13 06:49:00,199 [    INFO] [371/494] sub-V3582/sub-V3582_ses-20190801T120531_image/bb515947-0aad-4f27-b260-14795781bb68_external_file_0.avi: OK
+2026-12-13 06:49:00,248 [    INFO] [372/494] sub-V3582/sub-V3582_ses-20190730T131331_image/cf72f670-a512-4ccf-932b-663d7d77f776_external_file_0.avi: OK
+2026-12-13 06:49:00,299 [    INFO] [373/494] sub-V3582/sub-V3582_ses-20190726T175100_image/2fd2fa21-18a9-4f8c-95e0-92e50dff9600_external_file_0.avi: OK
+2026-12-13 06:49:00,348 [    INFO] [374/494] sub-V3582/sub-V3582_ses-20190805T131923_image/7c925aae-6b1e-49b2-aabd-f1a06b898419_external_file_0.avi: OK
+2026-12-13 06:49:00,395 [    INFO] [375/494] sub-V3582/sub-V3582_ses-20190728T130601_image/0e67f301-30b8-4bbb-895a-26a295463c6a_external_file_0.avi: OK
+2026-12-13 06:49:00,444 [    INFO] [376/494] sub-V1618/sub-V1618_ses-20190116T141731_image/f4feddce-6e9a-42bb-af89-12394a00127e_external_file_0.avi: OK
+2026-12-13 06:49:00,491 [    INFO] [377/494] sub-V1618/sub-V1618_ses-20190110T151636_image/1e0e04bd-a5e2-47c7-aff6-244b7e4ae58d_external_file_0.avi: OK
+2026-12-13 06:49:00,537 [    INFO] [378/494] sub-V5488/sub-V5488_ses-20200212T122853_image/1704abba-eeeb-455a-b2b1-1ac16aec5493_external_file_0.avi: OK
+2026-12-13 06:49:00,584 [    INFO] [379/494] sub-V5488/sub-V5488_ses-20200221T134616_image/8d18df0c-3391-4d13-9199-c22970c36102_external_file_0.avi: OK
+2026-12-13 06:49:00,632 [    INFO] [380/494] sub-V5488/sub-V5488_ses-20200225T122357_image/23a7bafb-33fc-488f-accc-2e4ffeadf74a_external_file_0.avi: OK
+2026-12-13 06:49:00,679 [    INFO] [381/494] sub-V5488/sub-V5488_ses-20200219T143411_image/cfc622ee-26cc-4bde-8d74-a5152644d395_external_file_0.avi: OK
+2026-12-13 06:49:00,726 [    INFO] [382/494] sub-V6074/sub-V6074_ses-20200624T141236_image/81011b85-7edb-4e38-afff-4d4245e29ae7_external_file_0.avi: OK
+2026-12-13 06:49:00,775 [    INFO] [383/494] sub-V6074/sub-V6074_ses-20200619T111812_image/7e494706-2c21-4530-b52c-9e83c92796ff_external_file_0.avi: OK
+2026-12-13 06:49:00,822 [    INFO] [384/494] sub-V6074/sub-V6074_ses-20200622T123816_image/b0ade9ca-208d-4548-8a59-2d0f1d451f4b_external_file_0.avi: OK
+2026-12-13 06:49:00,869 [    INFO] [385/494] sub-V6074/sub-V6074_ses-20200629T130446_image/1abedab2-80ec-4c8b-97a0-667cb327ecc0_external_file_0.avi: OK
+2026-12-13 06:49:00,916 [    INFO] [386/494] sub-V6074/sub-V6074_ses-20200617T103012_image/16613099-ee08-4689-9ea0-19cd473d1dd8_external_file_0.avi: OK
+2026-12-13 06:49:00,962 [    INFO] [387/494] sub-V6074/sub-V6074_ses-20200626T134410_image/12771438-b060-43eb-b94f-61fa16d20d54_external_file_0.avi: OK
+2026-12-13 06:49:01,008 [    INFO] [388/494] sub-V4485/sub-V4485_ses-20191105T160457_obj-11nluil_image/ad59ba22-ef90-44b8-b693-77fd10f43eb0_external_file_0.avi: OK
+2026-12-13 06:49:01,062 [    INFO] [389/494] sub-V4485/sub-V4485_ses-20191114T124354_image/609a5cf9-06a6-4e09-a6cf-749ede7b94a9_external_file_0.avi: OK
+2026-12-13 06:49:01,112 [    INFO] [390/494] sub-V4485/sub-V4485_ses-20191110T141127_image/abce6093-b382-4b95-946c-2511cf47f3bb_external_file_0.avi: OK
+2026-12-13 06:49:01,160 [    INFO] [391/494] sub-V4485/sub-V4485_ses-20191112T125739_image/e5340891-8c5d-45ac-b49c-24b0935d23da_external_file_0.avi: OK
+2026-12-13 06:49:01,209 [    INFO] [392/494] sub-V5673/sub-V5673_ses-20200325T102446_image/32c79be9-ab28-4761-a164-d69e7aa9e0d8_external_file_0.avi: OK
+2026-12-13 06:49:01,253 [    INFO] [393/494] sub-V5673/sub-V5673_ses-20200330T160119_image/9098455f-5641-4f01-94de-a6c81e28928d_external_file_0.avi: OK
+2026-12-13 06:49:01,300 [    INFO] [394/494] sub-V5673/sub-V5673_ses-20200325T163846_image/eeacc8f0-579e-4431-b5b0-7e1f00a3f562_external_file_0.avi: OK
+2026-12-13 06:49:01,347 [    INFO] [395/494] sub-V5673/sub-V5673_ses-20200403T142035_image/2cf4144e-0e7c-4c1a-809d-854fcc41318e_external_file_0.avi: OK
+2026-12-13 06:49:01,396 [    INFO] [396/494] sub-V5673/sub-V5673_ses-20200401T152251_image/7f82b5f5-be55-4eb9-bc26-9d0aff5e3b03_external_file_0.avi: OK
+2026-12-13 06:49:01,442 [    INFO] [397/494] sub-V5673/sub-V5673_ses-20200327T131448_image/694f592a-c171-461b-a04a-4fbd5dcced06_external_file_0.avi: OK
+2026-12-13 06:49:01,488 [    INFO] [398/494] sub-B1625/sub-B1625_ses-20210605T121853_image/a6f50624-84d6-4aeb-9f78-62cd63382ead_external_file_0.avi: OK
+2026-12-13 06:49:01,536 [    INFO] [399/494] sub-B1625/sub-B1625_ses-20210610T165444_image/a2a546f4-5312-4df4-9c59-702422a27f5c_external_file_0.avi: OK
+2026-12-13 06:49:01,583 [    INFO] [400/494] sub-B1625/sub-B1625_ses-20210603T134850_image/0abb12ba-be26-447f-b79e-107cb4859f13_external_file_0.avi: OK
+2026-12-13 06:49:01,630 [    INFO] [401/494] sub-B1625/sub-B1625_ses-20210601T090212_image/382e1ccf-68c7-40a1-b80b-06cb6e38df58_external_file_0.avi: OK
+2026-12-13 06:49:01,675 [    INFO] [402/494] sub-B1625/sub-B1625_ses-20210601T152359_image/27a2354f-0fd1-4b96-a95e-9ee8cf589cf9_external_file_0.avi: OK
+2026-12-13 06:49:01,720 [    INFO] [403/494] sub-B1625/sub-B1625_ses-20210608T131120_image/1947cba2-2dbd-4570-8211-d15b41153ff8_external_file_0.avi: OK
+2026-12-13 06:49:01,766 [    INFO] [404/494] sub-V2211/sub-V2211_ses-20190223T131227_image/95bce6b9-9aaf-4f44-a5a6-6eb965217c4d_external_file_0.avi: OK
+2026-12-13 06:49:01,812 [    INFO] [405/494] sub-V2211/sub-V2211_ses-20190220T125004_image/be5f8b44-33f4-4cf9-be02-e3183aad1626_external_file_0.avi: OK
+2026-12-13 06:49:01,860 [    INFO] [406/494] sub-V2211/sub-V2211_ses-20190218T133223_image/622f655d-dad3-4c80-ae9d-1ec2a68aa41f_external_file_0.avi: OK
+2026-12-13 06:49:01,913 [    INFO] [407/494] sub-V2211/sub-V2211_ses-20190227T141245_image/5f508fc0-570e-4835-adf4-87f0ceacf5a9_external_file_0.avi: OK
+2026-12-13 06:49:01,966 [    INFO] [408/494] sub-V5473/sub-V5473_ses-20200219T151606_image/b349234f-dc18-4898-a6ef-f065a9bd731c_external_file_0.avi: OK
+2026-12-13 06:49:02,016 [    INFO] [409/494] sub-V5473/sub-V5473_ses-20200221T145343_image/89ed0f00-141c-4301-9d80-c5e00d54e18e_external_file_0.avi: OK
+2026-12-13 06:49:02,062 [    INFO] [410/494] sub-V5473/sub-V5473_ses-20200212T132256_image/a1ad1d01-24c5-4d34-adac-9410f08178d0_external_file_0.avi: OK
+2026-12-13 06:49:02,109 [    INFO] [411/494] sub-V5473/sub-V5473_ses-20200225T130207_image/55add68d-b4c5-43fc-943a-a382b7b14c61_external_file_0.avi: OK
+2026-12-13 06:49:02,157 [    INFO] [412/494] sub-V5473/sub-V5473_ses-20200217T155830_image/8fc4eb58-0d78-430a-8fe5-50173436e660_external_file_0.avi: OK
+2026-12-13 06:49:02,205 [    INFO] [413/494] sub-V5473/sub-V5473_ses-20200214T114949_image/78c32576-e37c-409b-828a-eccfe67d4fef_external_file_0.avi: OK
+2026-12-13 06:49:02,251 [    INFO] [414/494] sub-V4011/sub-V4011_ses-20190920T132753_image/d7e4f231-d950-45bd-bc39-2fb7f2987519_external_file_0.avi: OK
+2026-12-13 06:49:02,299 [    INFO] [415/494] sub-V4011/sub-V4011_ses-20190927T121022_obj-1vm2pdy_image/27107d47-7fac-4228-af1c-80739d11a410_external_file_0.avi: OK
+2026-12-13 06:49:02,345 [    INFO] [416/494] sub-V4011/sub-V4011_ses-20190918T100326_image/c7b26637-8094-4ee4-b27b-5d030f30ac3d_external_file_0.avi: OK
+2026-12-13 06:49:02,389 [    INFO] [417/494] sub-V4011/sub-V4011_ses-20190925T122914_image/76608011-b595-42bd-8c1b-fc698862dd5f_external_file_0.avi: OK
+2026-12-13 06:49:02,435 [    INFO] [418/494] sub-V4011/sub-V4011_ses-20190923T132320_image/b950d0ec-a6fa-4385-8e9e-bb3054754fde_external_file_0.avi: OK
+2026-12-13 06:49:02,482 [    INFO] [419/494] sub-V4011/sub-V4011_ses-20190918T162157_image/daecca7c-169c-49d4-b87e-dae19b794b76_external_file_0.avi: OK
+2026-12-13 06:49:02,531 [    INFO] [420/494] sub-V3878/sub-V3878_ses-20190903T163223_image/3984796b-9cc6-43dd-b61a-e44eec8501e8_external_file_0.avi: OK
+2026-12-13 06:49:02,577 [    INFO] [421/494] sub-V3878/sub-V3878_ses-20190907T154117_image/7fa04296-82f6-44e8-87d9-52b60307efa5_external_file_0.avi: OK
+2026-12-13 06:49:02,624 [    INFO] [422/494] sub-V3878/sub-V3878_ses-20190909T123911_image/7a7274aa-29c3-40b6-8638-64499f71804a_external_file_0.avi: OK
+2026-12-13 06:49:02,672 [    INFO] [423/494] sub-V3878/sub-V3878_ses-20190903T095240_image/7836bf6f-e0cc-42ef-9172-5b929f50618c_external_file_0.avi: OK
+2026-12-13 06:49:02,720 [    INFO] [424/494] sub-V3878/sub-V3878_ses-20190905T114107_image/12e00068-1837-425f-8b2c-a0f8a044f216_external_file_0.avi: OK
+2026-12-13 06:49:02,769 [    INFO] [425/494] sub-V3878/sub-V3878_ses-20190911T132939_obj-16cayc1_image/1d176b11-6c11-48f2-9014-54ff0cdb284a_external_file_0.avi: OK
+2026-12-13 06:49:02,814 [    INFO] [426/494] sub-V6413/sub-V6413_ses-20200818T182746_image/273d5be3-0ea9-49d5-85b6-df02ab9b3d24_external_file_0.avi: OK
+2026-12-13 06:49:02,861 [    INFO] [427/494] sub-V6413/sub-V6413_ses-20200827T134713_image/d9cd232a-dcbf-4f6a-b6d0-daafa09afa48_external_file_0.avi: OK
+2026-12-13 06:49:02,904 [    INFO] [428/494] sub-V6413/sub-V6413_ses-20200825T132316_image/b66f24fb-3300-437f-ae63-87af6c760bbc_external_file_0.avi: OK
+2026-12-13 06:49:02,952 [    INFO] [429/494] sub-V6413/sub-V6413_ses-20200818T100722_image/8cbf49ba-31d3-4da3-b814-ce41284951e7_external_file_0.avi: OK
+2026-12-13 06:49:03,000 [    INFO] [430/494] sub-V6413/sub-V6413_ses-20200820T125500_image/c8112836-97ca-428c-8501-ad3c27d8c4b3_external_file_0.avi: OK
+2026-12-13 06:49:03,049 [    INFO] [431/494] sub-V6413/sub-V6413_ses-20200823T140215_image/ab92630b-a463-4832-a424-aac8e2d7bd36_external_file_0.avi: OK
+2026-12-13 06:49:03,099 [    INFO] [432/494] sub-V6413/sub-V6413_ses-20200818T161042_image/55be8ecd-4f0f-4715-81bf-c7b212e1d1c1_external_file_0.avi: OK
+2026-12-13 06:49:03,147 [    INFO] [433/494] sub-V3977/sub-V3977_ses-20190921T151055_image/99330992-1c31-4706-862b-8534b92ea21d_external_file_0.avi: OK
+2026-12-13 06:49:03,195 [    INFO] [434/494] sub-V3977/sub-V3977_ses-20190919T113224_image/8f296ba4-395d-4629-92a5-7509456dbb23_external_file_0.avi: OK
+2026-12-13 06:49:03,243 [    INFO] [435/494] sub-V3977/sub-V3977_ses-20191002T160832_image/0f61d02d-e065-4f51-b55a-ee6c80f31444_external_file_0.avi: OK
+2026-12-13 06:49:03,292 [    INFO] [436/494] sub-V3977/sub-V3977_ses-20190927T145657_image/9d915db4-bc4d-4fe3-b7d4-219797c5ae6e_external_file_0.avi: OK
+2026-12-13 06:49:03,341 [    INFO] [437/494] sub-V8540/sub-V8540_ses-20201120T161203_image/b5711905-3d9a-4606-9d2d-2f2d34e08356_external_file_0.avi: OK
+2026-12-13 06:49:03,390 [    INFO] [438/494] sub-V8540/sub-V8540_ses-20201120T095808_image/cb5158e5-f404-421b-bc95-382afe95248b_external_file_0.avi: OK
+2026-12-13 06:49:03,444 [    INFO] [439/494] sub-V8540/sub-V8540_ses-20201127T163147_image/cea79ba2-94c0-42ca-81cd-e29651ecf484_external_file_0.avi: OK
+2026-12-13 06:49:03,500 [    INFO] [440/494] sub-V8540/sub-V8540_ses-20201122T152703_image/0eb05868-6dcc-4830-9760-711f742d805b_external_file_0.avi: OK
+2026-12-13 06:49:03,554 [    INFO] [441/494] sub-V8540/sub-V8540_ses-20201124T172133_image/d34b0324-59c8-45ca-98c0-bfb9dc48db99_external_file_0.avi: OK
+2026-12-13 06:49:03,609 [    INFO] [442/494] sub-V8540/sub-V8540_ses-20201129T155848_image/05352af7-9bfa-47fc-8b5e-521e59dbd9f8_external_file_0.avi: OK
+2026-12-13 06:49:03,662 [    INFO] [443/494] sub-V3583/sub-V3583_ses-20190727T132526_image/3fbb0fd6-673f-4595-9bf3-1b68e8ae7ebb_external_file_0.avi: OK
+2026-12-13 06:49:03,717 [    INFO] [444/494] sub-V3583/sub-V3583_ses-20190729T130844_image/35be91d3-dc6f-46fa-8ad3-065cef1969fd_external_file_0.avi: OK
+2026-12-13 06:49:03,771 [    INFO] [445/494] sub-V3583/sub-V3583_ses-20190725T095052_image/554033b5-be4a-4854-9b4e-f84c0a7becbd_external_file_0.avi: OK
+2026-12-13 06:49:03,827 [    INFO] [446/494] sub-V3583/sub-V3583_ses-20190731T131621_image/efa3e88a-ae62-4281-af3c-bfd3392fd482_external_file_0.avi: OK
+2026-12-13 06:49:03,883 [    INFO] [447/494] sub-V3583/sub-V3583_ses-20190802T135132_image/7501a83f-24ab-4be0-bf7d-afc4aa760c1a_external_file_0.avi: OK
+2026-12-13 06:49:03,939 [    INFO] [448/494] sub-V4064/sub-V4064_ses-20190919T093512_image/3ea1131d-1fce-404a-bd0b-8c54c8dd2893_external_file_0.avi: OK
+2026-12-13 06:49:03,995 [    INFO] [449/494] sub-V4064/sub-V4064_ses-20190927T123845_image/6c352f02-6a17-4997-8a51-46eb24cbbbb8_external_file_0.avi: OK
+2026-12-13 06:49:04,050 [    INFO] [450/494] sub-V4064/sub-V4064_ses-20190923T153646_image/9b8622cc-f7fe-4c01-ab0a-98cc37fa4f7b_external_file_0.avi: OK
+2026-12-13 06:49:04,101 [    INFO] [451/494] sub-V4064/sub-V4064_ses-20190919T161504_image/4122b0c1-c84a-4525-8992-fa8f2c46fa05_external_file_0.avi: OK
+2026-12-13 06:49:04,152 [    INFO] [452/494] sub-V4064/sub-V4064_ses-20190925T140442_image/21e2234f-65f1-442d-aa2d-d8f14473adbf_external_file_0.avi: OK
+2026-12-13 06:49:04,202 [    INFO] [453/494] sub-B1669/sub-B1669_ses-20210610T122920_image/9f66bf4c-9216-4f85-bd93-0ff12cb3dea4_external_file_0.avi: OK
+2026-12-13 06:49:04,251 [    INFO] [454/494] sub-B1669/sub-B1669_ses-20210601T095529_image/7de687cf-a3e1-409e-b1b4-6cd20862150b_external_file_0.avi: OK
+2026-12-13 06:49:04,305 [    INFO] [455/494] sub-B1669/sub-B1669_ses-20210608T145510_image/19a2ade5-1b95-4d17-870e-0c7c93bc0040_external_file_0.avi: OK
+2026-12-13 06:49:04,361 [    INFO] [456/494] sub-B1669/sub-B1669_ses-20210603T144054_image/24df11c7-40f6-4123-854f-5c44777d496d_external_file_0.avi: OK
+2026-12-13 06:49:04,422 [    INFO] [457/494] sub-B1669/sub-B1669_ses-20210613T142910_image/8edecc0b-a6c7-48ae-998a-07c6b2a30f57_external_file_0.avi: OK
+2026-12-13 06:49:04,479 [    INFO] [458/494] sub-B1669/sub-B1669_ses-20210606T131513_image/f9fc70e3-a8a6-4f3d-a39c-ddbbb8eb34e4_external_file_0.avi: OK
+2026-12-13 06:49:04,538 [    INFO] [459/494] sub-V5457/sub-V5457_ses-20200224T155152_image/43ba2d28-4964-464e-84aa-387595e02594_external_file_0.avi: OK
+2026-12-13 06:49:04,596 [    INFO] [460/494] sub-V5457/sub-V5457_ses-20200221T104535_image/c691d983-1c8e-49f6-aecb-e90c96737cd7_external_file_0.avi: OK
+2026-12-13 06:49:04,652 [    INFO] [461/494] sub-V5457/sub-V5457_ses-20200226T144856_image/7aebfa1c-a480-40be-be01-04c59a7f0161_external_file_0.avi: OK
+2026-12-13 06:49:04,710 [    INFO] [462/494] sub-V5457/sub-V5457_ses-20200228T134825_image/97ded9a1-62d9-4283-b406-fd558c73e0c7_external_file_0.avi: OK
+2026-12-13 06:49:04,762 [    INFO] [463/494] sub-V5457/sub-V5457_ses-20200219T123540_image/520423cd-1b5a-4062-baa1-23c1f878182e_external_file_0.avi: OK
+2026-12-13 06:49:04,819 [    INFO] [464/494] sub-V5457/sub-V5457_ses-20200303T140308_image/3cc47b14-4e8c-4b77-a3b8-8981855e8044_external_file_0.avi: OK
+2026-12-13 06:49:04,877 [    INFO] [465/494] sub-V9936/sub-V9936_ses-20200925T150812_image/1a14e476-e235-4e76-9169-31ecdd139892_external_file_0.avi: OK
+2026-12-13 06:49:04,931 [    INFO] [466/494] sub-V9936/sub-V9936_ses-20200923T111717_image/8f8a0555-1d0a-4fab-baca-fca4339c5741_external_file_0.avi: OK
+2026-12-13 06:49:04,987 [    INFO] [467/494] sub-V9936/sub-V9936_ses-20201005T152629_obj-2qqi1j_image/6f596d8a-b7d2-44ea-a2ed-64fde9e8d68d_external_file_0.avi: OK
+2026-12-13 06:49:05,045 [    INFO] [468/494] sub-V9936/sub-V9936_ses-20200928T155726_image/0d27b63d-637f-431e-b1d6-2ca5c5c720bd_external_file_0.avi: OK
+2026-12-13 06:49:05,102 [    INFO] [469/494] sub-V9936/sub-V9936_ses-20201002T145243_image/39557a70-a7a5-4303-8c4f-176a2f6bf69f_external_file_0.avi: OK
+2026-12-13 06:49:05,158 [    INFO] [470/494] sub-V9936/sub-V9936_ses-20200930T143851_image/f935d4be-8a37-4aaf-9359-5b01fbd52eb6_external_file_0.avi: OK
+2026-12-13 06:49:05,212 [    INFO] [471/494] sub-V5161/sub-V5161_ses-20200110T105905_image/049c4933-8153-447d-be41-9d5f4d1628b0_external_file_0.avi: OK
+2026-12-13 06:49:05,266 [    INFO] [472/494] sub-V5161/sub-V5161_ses-20200117T131418_image/e0c16d89-d46a-41c5-b56a-d7997c72a660_external_file_0.avi: OK
+2026-12-13 06:49:05,322 [    INFO] [473/494] sub-V5161/sub-V5161_ses-20200115T140105_image/b8a6bc0b-0ecd-420f-bffd-baf9961e1606_external_file_0.avi: OK
+2026-12-13 06:49:05,380 [    INFO] [474/494] sub-V5161/sub-V5161_ses-20200120T122547_image/6a31bece-dcd3-497f-96f0-bb233f12fc71_external_file_0.avi: OK
+2026-12-13 06:49:05,441 [    INFO] [475/494] sub-V5161/sub-V5161_ses-20200108T092930_image/713689f0-4520-490e-9772-3eebbefd742c_external_file_0.avi: OK
+2026-12-13 06:49:05,500 [    INFO] [476/494] sub-V5161/sub-V5161_ses-20200113T115148_obj-7ck4nc_image/44f322af-c2aa-4e1d-8b1c-d70e77fd4eb2_external_file_0.avi: OK
+2026-12-13 06:49:05,556 [    INFO] [477/494] sub-V8547/sub-V8547_ses-20201119T161322_image/d34459ff-e14d-409a-a802-06d851c0db76_external_file_0.avi: OK
+2026-12-13 06:49:05,612 [    INFO] [478/494] sub-V8547/sub-V8547_ses-20201123T123546_image/96b2c975-5c17-4833-b51c-7b8305c78fc4_external_file_0.avi: OK
+2026-12-13 06:49:05,668 [    INFO] [479/494] sub-V8547/sub-V8547_ses-20201127T190405_image/a4418684-e1e7-4150-97b3-ad740f663a61_external_file_0.avi: OK
+2026-12-13 06:49:05,721 [    INFO] [480/494] sub-V8547/sub-V8547_ses-20201121T140835_image/3fdee09a-5e57-4602-8385-ee28e05e28c8_external_file_0.avi: OK
+2026-12-13 06:49:05,775 [    INFO] [481/494] sub-V8547/sub-V8547_ses-20201125T122215_image/ec530238-855a-4680-8b6b-09a5d9c53705_external_file_0.avi: OK
+2026-12-13 06:49:05,828 [    INFO] [482/494] sub-V8547/sub-V8547_ses-20201119T100056_image/e897ae24-3eb2-4004-8914-c8b008b80653_external_file_0.avi: OK
+2026-12-13 06:49:05,881 [    INFO] [483/494] sub-V9935/sub-V9935_ses-20200930T125343_image/cc509be2-98c3-42aa-89ab-e5919a61857e_external_file_0.avi: OK
+2026-12-13 06:49:05,940 [    INFO] [484/494] sub-V9935/sub-V9935_ses-20201005T143449_image/f86be132-389c-43ae-bea1-afa7f15fae1e_external_file_0.avi: OK
+2026-12-13 06:49:05,995 [    INFO] [485/494] sub-V9935/sub-V9935_ses-20201002T125905_image/6060a830-fdef-4a12-bcd3-e50e66f09ce1_external_file_0.avi: OK
+2026-12-13 06:49:06,048 [    INFO] [486/494] sub-V9935/sub-V9935_ses-20200923T102200_image/87b8178a-60bf-4a3f-9826-d35ed0e2378b_external_file_0.avi: OK
+2026-12-13 06:49:06,103 [    INFO] [487/494] sub-V9935/sub-V9935_ses-20200928T123945_image/a56fc329-5b3c-498c-9054-3c39c7e94ec1_external_file_0.avi: OK
+2026-12-13 06:49:06,157 [    INFO] [488/494] sub-V9935/sub-V9935_ses-20200925T141341_image/7fda762c-b0e7-4b16-bde7-710cdd7a9395_external_file_0.avi: OK
+2026-12-13 06:49:06,212 [    INFO] [489/494] sub-V3950/sub-V3950_ses-20190909T142119_image/4828771d-3ab0-4bc4-bc5a-63bfe87f0115_external_file_0.avi: OK
+2026-12-13 06:49:06,269 [    INFO] [490/494] sub-V3950/sub-V3950_ses-20190916T142610_image/0415503d-c0df-4be9-b2c5-3b82881e4b90_external_file_0.avi: OK
+2026-12-13 06:49:06,329 [    INFO] [491/494] sub-V3950/sub-V3950_ses-20190913T132655_image/d0441bf3-3adb-41b5-87a4-4c41572c4b38_external_file_0.avi: OK
+2026-12-13 06:49:06,383 [    INFO] [492/494] sub-V3950/sub-V3950_ses-20190911T142604_image/5a8f9f7a-6970-41f3-9114-8ed818751b65_external_file_0.avi: OK
+2026-12-13 06:49:06,439 [    INFO] [493/494] sub-V3950/sub-V3950_ses-20190906T112347_image/f4837b07-8816-4774-875f-bcab63ec7baa_external_file_0.avi: OK
+2026-12-13 06:49:06,499 [    INFO] [494/494] sub-V3950/sub-V3950_ses-20190904T140235_image/1edb3736-055b-4f0a-a38d-e5dd6794ac7a_external_file_0.avi: OK
+2026-12-13 06:49:07,834 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1041
+By severity:
+  ERROR: 250
+  WARNING: 297
+  INFO: 494
+By validator:
+  nwbinspector: 547
+  dandi: 494
+By standard:
+  N/A: 547
+  DANDI-LAYOUT: 494
+2026-12-13 06:49:07,834 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.44.53Z-3911.log
+2026-12-13 06:49:08,448 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.49.08Z-69425.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
